@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --secondary-clr: #596d48;
+    --background-clr: #f9fafb;
+    --text-clr: #000000;
+
+    --bottom-mrg: 4rem;
+    --padding-input: 15px;
+}
+
+body{
+    display: flex;
+}
+
+.slika-logo{
+    background-image: url(img/halie-west-25xggax4bSA-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.slika-logo .logo{
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    padding: 2rem 10em;
+    margin-top: 10rem;
+}
+
+.slika-logo .logo img{
+    height: 10rem;
+}
+
+.slika-logo .logo h1{
+    font-size: 4em;
+    color: var(--background-clr);
+}
+
+.forma{
+    margin-top: 10rem;
+    width: 100%;
+}
+
+.forma .naslov{
+    margin-left: var(--bottom-mrg);
+}
+
+.forma .podnaslov{
+    margin-left: var(--bottom-mrg);
+    margin-top: 2rem;
+    margin-bottom: var(--bottom-mrg);
+}
+
+.forma .sign{
+    padding-left: var(--bottom-mrg);
+    border: 1px solid grey;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    margin-bottom: calc(var(--bottom-mrg) / 2);
+}
+
+.forma .sign h1{
+    margin-bottom: 2rem;
+}
+
+.forma .sign input{
+    padding: 4px;
+    border: 2px solid grey;
+    outline: none;
+    border-radius: 7px;
+}
+
+.forma .sign input:focus{
+    border: 2px solid blue;
+    outline: none;
+}
+
+.forma .sign input:user-invalid{
+    border: 2px solid red;
+    outline: none;
+}
+
+.forma .sign .red{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: calc(var(--bottom-mrg) / 2);
+}
+
+.forma input[type="submit"]{
+    cursor: pointer;
+    margin-left: var(--bottom-mrg);
+    padding: 10px 40px;
+    border: 2px solid var(--secondary-clr);
+    background-color: var(--secondary-clr);
+    color: var(--background-clr);
+    font-size: 1rem;
+    border-radius: 10px;
+    transition: .5s ease;
+}
+
+.forma input[type="submit"]:hover{
+    background-color: var(--background-clr);
+    color: var(--secondary-clr);
+}
